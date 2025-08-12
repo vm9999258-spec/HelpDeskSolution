@@ -1,0 +1,15 @@
+body {
+    background: #f6f8fb;
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+.table-hover tbody tr:hover {
+    background: #f1f6ff;
+}
+
+.card {
+    border-radius: 12px;
+}

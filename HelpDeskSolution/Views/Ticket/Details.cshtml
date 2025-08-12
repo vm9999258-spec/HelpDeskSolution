@@ -1,0 +1,13 @@
+﻿@model HelpDeskSolution.DTOs.TicketDto
+@{
+    ViewData["Title"] = "Ticket Details";
+}
+<div class="card">
+    <div class="card-body">
+        <h4>@Model.Subject</h4>
+        <p class="text-muted">Priority: @Model.Priority | Status: @Model.Status</p>
+        <hr />
+        <p>@Model.Description</p>
+        <a class="btn btn-secondary" href="/tickets">Back</a>
+    </div>
+</div>
