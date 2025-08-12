@@ -34,7 +34,7 @@ namespace HelpDeskSolution.Controllers
         {
            
             if (!ModelState.IsValid) return BadRequest(ModelState);
-            var created = await _ticketService.CreateAsync(dto, DemoTenantId);
+            var created = await _ticketService.CreateAsync(dto, DemoTenantId); 
             await _hub.Clients.Group($"tenant_{DemoTenantId}").SendAsync("NewTicket", created);
             return RedirectToAction("Index");
         }
